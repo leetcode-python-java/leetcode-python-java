@@ -1,14 +1,16 @@
 # 110. 平衡二叉树 - LeetCode Python/Java/C++/JS/C#/Go/Ruby 题解
 
-> [**前往 coder.id 打造你的开发者个人IP →**](https://www.coder.id)
+> [**前往 is.bio 打造你的开发者个人IP →**](https://is.bio)
 
-访问原文链接：[110. 平衡二叉树 - LeetCode Python/Java/C++/JS/C#/Go/Ruby 题解](https://www.coder.id/leetcode/zh/solutions/110-balanced-binary-tree)，体验更佳！
+访问原文链接：[110. 平衡二叉树 - LeetCode Python/Java/C++/JS/C#/Go/Ruby 题解](https://owner.dev/leetcode/110-balanced-binary-tree)，体验更佳！
 
 力扣链接：[110. 平衡二叉树](https://leetcode.cn/problems/balanced-binary-tree), 难度等级：**简单**。
 
 ## LeetCode “110. 平衡二叉树”问题描述
 
 给定一个二叉树，判断它是否是 **平衡二叉树**。
+
+平衡二叉树 是指该树所有节点的左右子树的高度相差不超过 1。
 
 ### [示例 1]
 
@@ -81,19 +83,19 @@ def get_depth(node):
 >
 > 掌握算法是成功的基石，而全方位展示你的才华则是获得垂青的关键。
 >
-> 我的另一个项目 [**coder.id**](https://www.coder.id) —— 专为程序员打造的“全能型”个人品牌展示平台。
+> 我的另一个项目 [**is.bio**](https://is.bio) —— 专为程序员打造的“全能型”个人品牌展示平台。
 >
 > **三位一体（All-In-One）的职场利器：**
 > - 📄 **简历 + 作品集 + 博客：** 将你的 GitHub 项目、技术心得与职场经历完美融合。
 > - 🌐 **永久免费自定义域名：** 支持绑定你自己的独立域名，且该功能永久免费。
-> - ✨ **顶级行业子域名：** 提供 `name.coder.id`，极具职业含金量的专属域名。
+> - ✨ **顶级行业子域名：** 提供 `name.is.bio`，极具职业含金量的专属域名。
 
 >
-> [**立即前往 coder.id 打造你的个人品牌 →**](https://www.coder.id)
+> [**立即前往 is.bio 打造你的个人品牌 →**](https://is.bio)
 
 ---
 
-访问原文链接：[110. 平衡二叉树 - LeetCode Python/Java/C++/JS/C#/Go/Ruby 题解](https://www.coder.id/leetcode/zh/solutions/110-balanced-binary-tree)，体验更佳！
+访问原文链接：[110. 平衡二叉树 - LeetCode Python/Java/C++/JS/C#/Go/Ruby 题解](https://owner.dev/leetcode/110-balanced-binary-tree)，体验更佳！
 
 GitHub 仓库: [leetcode-python-java](https://github.com/leetcode-python-java/leetcode-python-java).
 
